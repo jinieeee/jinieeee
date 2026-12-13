@@ -1,7 +1,21 @@
+## 🧰 기술 스택
+**Frontend**<br>
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square) ![Zustand](https://img.shields.io/badge/-Zustand-443E38?style=flat-square)
+
+**Backend**<br>
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square) ![Spring%20Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square) ![MyBatis](https://img.shields.io/badge/-MyBatis-000000?style=flat-square)
+
+**Database & Infrastructure**<br>
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square)
+
+**Tools**<br>
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square)
+
 ## 🚀 자기소개
-문서화와 아키텍처 개선에 강점이 있는 4년차 웹개발자 이지은입니다.<br>
-React, NextJS, TypeScript, Java, Spring boot, PostgreSql, MySql 등 백엔드와 프론트엔드 개발, 운영한 경험이 있습니다. 서버 부하, 보안, 데이터 무결성 등 다양한 운영 이슈를 고려하며 안정성과 확장성을 중점으로 개발하기 위해 노력하고 있습니다. <br>
-현재는 (주)플래티어의 솔루션의 고도화와 추가 기능 개발을 담당하고 있습니다.
+웹 프론트엔드와 백엔드를 함께 개발하며, 이제 만 5년 차를 앞둔 개발자 이지은입니다.<br>
+요구사항 분석부터 설계, 구현, 검증까지 주도적으로 연결하고 문서화와 아키텍처 개선으로 팀의 개발 기반을 다지는 데 강점이 있습니다. React, Next.js, TypeScript, Java, Spring Boot와 MySQL, PostgreSQL 등을 활용해 왔으며, 성능·보안·데이터 무결성 등 운영 품질을 고려한 개발을 지향합니다.<br>
+빠르게 실행하고 주도적으로 추진하는 편이며, 속도에 치우치지 않도록 요구사항과 영향 범위를 먼저 정리하고 단계별 검증과 공유로 완성도를 함께 챙깁니다.<br>
+최근에는 AI를 코드 생성에 활용하는 데서 나아가 기획 분석, 개발, 검증, 테스트 자동화로 확장하고 있습니다. 현재 (주)플래티어에서 솔루션 고도화와 신규 기능 개발을 담당하고 있습니다.
 <hr />
 
 ## 👩‍💻 경력기술서
@@ -10,7 +24,46 @@ React, NextJS, TypeScript, Java, Spring boot, PostgreSql, MySql 등 백엔드와
 <br>
 <table>
 <tr align="left">
-<th valign="top">플래티어 X2BEE 솔루션<br>2025.03 ~</th>
+<th valign="top">플래티어 X2BEE 솔루션<br>2026.10 ~</th>
+<td>
+[주요 역할 및 기여]<br>
+- AI 기반 코드 개발 파이프라인의 변경량 증가에 대응하기 위해 회귀 테스트 자동화 도구 개발<br>
+- 전일 커밋 내역을 분석해 영향받는 화면을 식별하고 UI 테스트 수행<br>
+- 테스트 화면을 캡처해 기대 동작 여부를 확인할 수 있도록 검증 흐름 자동화<br><br>
+</td>
+</tr>
+<tr align="left">
+<th valign="top">PGEN 프로모션 이미지 생성 솔루션<br>2026.08 ~ 2026.10</th>
+<td>
+[주요 역할 및 기여]<br>
+- AI를 활용해 여러 프로젝트로 분산된 코드베이스를 통합·리팩터링하고 통합 과정의 이슈 해결<br>
+- AI 개발 과정에서 불필요한 코드 생성과 검증을 우회하는 편법을 줄이는 방향으로 코드 품질 관리<br>
+- 온프레미스 환경의 Kubernetes 구축 업무를 수행하며 TA 역할을 시작<br>
+- 멀티테넌트 환경에서 테넌트별 설정 및 실행 환경 구성 경험<br><br>
+</td>
+</tr>
+<tr align="left">
+<th valign="top">플래티어 X2BEE 솔루션<br>2026.04 ~ 2026.08</th>
+<td>
+[주요 역할 및 기여]<br>
+- AI를 활용한 개발을 기획 분석, 구현, 검증으로 확장<br>
+- 이커머스 본부 개발자 대상 사내 기술 공유 발표 진행<br>
+- 퍼블리싱 범위와 비용 절감 관점에서 Figma 디자인을 프론트엔드 UI로 자동 전환하는 방안 공유<br>
+- MCP와 Skill을 활용한 자동화 흐름 및 적용 전제조건 설명<br>
+- 자동 생성 결과의 검증 방법과 자동화의 한계 공유<br><br>
+</td>
+</tr>
+<tr align="left">
+<th valign="top">대명아임레디몰 폐쇄몰<br>2025.08 ~ 2026.03</th>
+<td>
+[주요 역할 및 기여]<br>
+- 프로젝트에 선투입되어 개발과 함께 일부 관리자 역할 수행<br>
+- 주문 클레임 모듈 RFP 분석부터 신규 기능 설계, DB 설계 및 개발까지 전 과정 담당<br>
+- Cursor AI를 활용해 개발 업무 수행<br><br>
+</td>
+</tr>
+<tr align="left">
+<th valign="top">플래티어 X2BEE 솔루션<br>2025.03 ~ 2025.07</th>
 <td>
 [기술 스택] MySql, Spring boot, Java, MyBatis <br>
 [주요 역할 및 기여] <br>
